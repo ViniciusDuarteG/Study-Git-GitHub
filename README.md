@@ -11,5 +11,18 @@ O git é um software de versionamento local, que consegue enviar, por PUSH para 
 - O que é GitHub?
 Plataforma de Rede Social para Programadores. Uma comunidade em que você vai realizar trocas de informações.
 
-## Instalação do Git e preparação da máquina
+## Criando repositórios
+
+Dentro do software do github você cria o repositório. Onde te permite:
+- publicar dentro do gitHub
+- abrir o VS Code (caso você tenha configurado para utilizar ele)
+- visualizar o repositório na web
+
+## Clonando o repositório
+
+Abra o GitHub Desktop > File > Clone Repositório (ctrl + shitf + O) > Selecione o repositório 
+
+
+
+
 
