@@ -28,5 +28,15 @@ O arquivo Readme.md é um arquivo de texto, que com caracteres especiais pode te
 
 Atraves desse site https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax é possivel utilizar várias marcações de texto, deixando assim ele mais fácil de ler
 
+O gitHub utilização a linguagem MArkdown para escrita, nesse link acima é possível realizar um tutorial de como escrever. 
+
+## Branches 
+
+Branches são ramificações do software principal. 
+- Master - O ramo principal, a origem do projeot
+- Branch - Versões paralelas do ramo principal do software 
+- Origin - backup local do projeoto
+- Commit na master - São versões novas da master
+- 
 
 
