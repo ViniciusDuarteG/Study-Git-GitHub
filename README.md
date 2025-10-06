@@ -22,7 +22,11 @@ Dentro do software do github você cria o repositório. Onde te permite:
 
 Abra o GitHub Desktop > File > Clone Repositório (ctrl + shitf + O) > Selecione o repositório 
 
+## Enfeitando o seu README.MD:
 
+O arquivo Readme.md é um arquivo de texto, que com caracteres especiais pode ter marcações que facilitem a leitura.
+
+Atraves desse site https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax é possivel utilizar várias marcações de texto, deixando assim ele mais fácil de ler
 
 
 
